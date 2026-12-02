@@ -22,11 +22,11 @@
   .title p { margin: 0; font-size: 15pt; color: #5d6b75; }
   .title b { color: #b5651d; }
 
-  .mosaic { margin: 0 16mm; display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 62mm 62mm 54mm; gap: 3mm; }
+  .mosaic { margin: 0 16mm; display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 50mm 50mm 44mm; gap: 3mm; }
   .mosaic img { width: 100%; height: 100%; object-fit: cover; border-radius: 3mm; display: block; }
   .mosaic .big { grid-column: 1 / 2; grid-row: 1 / 3; }
 
-  .info { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; padding: 9mm 16mm 9mm; }
+  .info { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; padding: 7mm 16mm 0; }
   .info h2 { font-family: "Playfair Display", serif; color: #073f5f; font-size: 22pt; margin: 0 0 2mm; border-bottom: 1mm solid #e8a33d; display: inline-block; padding-bottom: 1mm; }
   .info ul { list-style: none; padding: 0; margin: 2mm 0 0; font-size: 14pt; line-height: 1.6; }
 
@@ -37,6 +37,12 @@
   .qr { text-align: center; }
   .qr img { width: 58mm; height: 58mm; background: #fff; padding: 3mm; border-radius: 3mm; display: block; }
   .qr small { display: block; margin-top: 2mm; font-size: 11pt; font-weight: 600; color: #ffd591; }
+  .trips { margin: 6mm 16mm 8mm; }
+  .trips h2 { font-family: "Playfair Display", serif; font-size: 18pt; color: #073f5f; margin: 0 0 3mm; }
+  .trip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; }
+  .trip-grid div { background: #eaf2f7; border: none; border-radius: 2.5mm; padding: 2.8mm 3.5mm; }
+  .trip-grid b { display: block; font-size: 12pt; color: #073f5f; }
+  .trip-grid span { display: block; font-size: 10pt; color: #5d6b75; margin-top: .5mm; }
 </style>
 </head>
 <body>
@@ -80,6 +86,18 @@
         <li>🌴 Anlage mit Beach-Bar, strandnah</li>
         <li>💶 Preis auf Anfrage</li>
       </ul>
+    </div>
+  </div>
+
+  <div class="trips">
+    <h2>🚗 Ausflugsziele mit dem Mietwagen</h2>
+    <div class="trip-grid">
+      <div><b>⛰️ Olymp &amp; Litochoro</b><span>Götterberg &amp; Enipeas-Schlucht · ca. 30 Min.</span></div>
+      <div><b>🏛️ Antikes Dion</b><span>Ausgrabungen &amp; Museum · ca. 20 Min.</span></div>
+      <div><b>🏰 Burg Platamonas</b><span>Kreuzritterburg über dem Meer · ca. 30 Min.</span></div>
+      <div><b>👑 Vergina</b><span>Makedonische Königsgräber (UNESCO) · ca. 1 Std.</span></div>
+      <div><b>🏙️ Thessaloniki</b><span>Weißer Turm &amp; Uferpromenade · ca. 1 Std.</span></div>
+      <div><b>⛪ Meteora-Klöster</b><span>Klöster auf Felsen (UNESCO) · ca. 2½ Std.</span></div>
     </div>
   </div>
 

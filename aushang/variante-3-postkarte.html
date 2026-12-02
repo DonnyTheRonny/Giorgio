@@ -21,7 +21,8 @@
   .head h1 { font-family: "Playfair Display", serif; color: #073f5f; font-size: 62pt; margin: 2mm 0 1mm; line-height: 1; }
   .head p { margin: 0; font-size: 15pt; color: #5d6b75; }
 
-  .board { position: relative; height: 222mm; margin: 4mm 10mm 0; }
+  .board { position: relative; height: 166mm; margin: 4mm 10mm 0; }
+  .board-inner { position: relative; height: 222mm; transform: scale(.74); transform-origin: top center; }
   .polaroid { position: absolute; background: #fff; padding: 3.5mm 3.5mm 11mm; box-shadow: 0 2mm 5mm rgba(0,0,0,.18); }
   .polaroid img { display: block; width: 100%; height: calc(100% - 0mm); object-fit: cover; }
   .polaroid span { position: absolute; left: 0; right: 0; bottom: 2.5mm; text-align: center; font-family: "Playfair Display", serif; font-size: 14pt; color: #073f5f; }
@@ -35,13 +36,19 @@
   .text h2 { font-family: "Playfair Display", serif; color: #073f5f; font-size: 20pt; margin: 0 0 1.5mm; }
   .text ul { list-style: none; padding: 0; margin: 0; font-size: 14pt; line-height: 1.6; }
 
-  .bottom { margin-top: auto; display: grid; grid-template-columns: 1fr 64mm; gap: 8mm; align-items: center; padding: 0 22mm 18mm; }
+  .bottom { margin-top: auto; display: grid; grid-template-columns: 1fr 64mm; gap: 8mm; align-items: center; padding: 0 22mm 16mm; }
   .bottom h3 { font-family: "Playfair Display", serif; color: #b5651d; font-size: 26pt; margin: 0 0 2mm; }
   .bottom p { margin: 0 0 3mm; font-size: 12.5pt; color: #3d4a54; }
   .contact { font-size: 16pt; font-weight: 600; line-height: 1.65; color: #073f5f; }
   .stamp { background: #fff; padding: 4mm; border: 1.2mm dashed #0b5d8c; transform: rotate(3deg); text-align: center; }
   .stamp img { width: 100%; display: block; }
   .stamp small { display: block; margin-top: 2mm; font-size: 10.5pt; font-weight: 600; color: #0b5d8c; }
+  .trips { margin: 5mm 22mm 7mm; }
+  .trips h2 { font-family: "Playfair Display", serif; font-size: 18pt; color: #073f5f; margin: 0 0 3mm; }
+  .trip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; }
+  .trip-grid div { background: rgba(255,255,255,.7); border: .3mm solid #d9cbb4; border-radius: 2.5mm; padding: 2.8mm 3.5mm; }
+  .trip-grid b { display: block; font-size: 12pt; color: #073f5f; }
+  .trip-grid span { display: block; font-size: 10pt; color: #5d6b75; margin-top: .5mm; }
 </style>
 </head>
 <body>
@@ -52,13 +59,13 @@
     <p>Ferienhaus &amp; Ferienwohnung von Giorgio – Ihrem Gastgeber vom Orfeo Greco</p>
   </div>
 
-  <div class="board">
+  <div class="board"><div class="board-inner">
     <div class="polaroid p1"><img src="../assets/img/haus-1.jpg" alt=""><span>Unser Ferienhaus</span></div>
     <div class="polaroid p2"><img src="../assets/img/wohnung-1.jpg" alt=""><span>Abends auf der Terrasse</span></div>
     <div class="polaroid p3"><img src="../assets/img/haus-3.jpg" alt=""><span>Hängesessel</span></div>
     <div class="polaroid p4"><img src="../assets/img/wohnung-10.jpg" alt=""><span>Abkühlung im Pool</span></div>
     <div class="polaroid p5"><img src="../assets/img/wohnung-9.jpg" alt=""><span>Ab an den Strand</span></div>
-  </div>
+  </div></div>
 
   <div class="text">
     <div>
@@ -76,6 +83,18 @@
         <li>🏊 Terrasse mit Pool</li>
         <li>💶 Preis auf Anfrage</li>
       </ul>
+    </div>
+  </div>
+
+  <div class="trips">
+    <h2>🚗 Ausflugsziele mit dem Mietwagen</h2>
+    <div class="trip-grid">
+      <div><b>⛰️ Olymp &amp; Litochoro</b><span>Götterberg &amp; Enipeas-Schlucht · ca. 30 Min.</span></div>
+      <div><b>🏛️ Antikes Dion</b><span>Ausgrabungen &amp; Museum · ca. 20 Min.</span></div>
+      <div><b>🏰 Burg Platamonas</b><span>Kreuzritterburg über dem Meer · ca. 30 Min.</span></div>
+      <div><b>👑 Vergina</b><span>Makedonische Königsgräber (UNESCO) · ca. 1 Std.</span></div>
+      <div><b>🏙️ Thessaloniki</b><span>Weißer Turm &amp; Uferpromenade · ca. 1 Std.</span></div>
+      <div><b>⛪ Meteora-Klöster</b><span>Klöster auf Felsen (UNESCO) · ca. 2½ Std.</span></div>
     </div>
   </div>
 
